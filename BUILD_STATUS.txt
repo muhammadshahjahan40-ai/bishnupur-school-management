@@ -1,0 +1,6 @@
+Build verification: NOT RUN.
+Reason: Flutter/Dart SDK is not installed in the file-generation environment.
+Before release, run flutter create . --platforms=android,windows, flutter pub get, flutter analyze, flutter test, and build APK/Windows on supported machines.
+This package is a source-code prototype, not a prebuilt APK or Windows installer.
+
+GitHub Actions workflow added at .github/workflows/build.yml. It generates Android/Windows platform scaffolding and attempts release builds on GitHub-hosted runners. Build success is not guaranteed until the workflow completes successfully.
